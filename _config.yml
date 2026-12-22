@@ -1,6 +1,62 @@
-title: TheDyingYAK's Space
-description: A space for me to ramble.
-show_downloads: false
-google_analytics: G-2C266DPV63
-theme: jekyll-theme-hacker
+title: TheDyingYAK
+description: Notes on red teaming, detection, and why those things fail.
+url: https://thedyingyak.github.io
+baseurl: ""
 author: TheDyingYAK
+lang: en-US
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+highlighter: rouge
+permalink: /writing/:title/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+collections:
+  notes:
+    output: true
+    permalink: /notes/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: notes
+    values:
+      layout: note
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md
+  - LICENSE
+  - jekyll-theme-hacker.gemspec
+  - script
+  - docs
+  - Backups
+  - .travis.yml
+  - .rubocop.yml
+  - .DS_Store
+  - mise.toml
+
+google_analytics: G-2C266DPV63
+social:
+  github: TheDyingYAK

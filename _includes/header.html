@@ -1,0 +1,10 @@
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' or page.layout == 'post' %} aria-current="page"{% endif %}>Writing</a>
+      <a href="{{ '/notes/' | relative_url }}"{% if page.url == '/notes/' or page.layout == 'note' %} aria-current="page"{% endif %}>Notes</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+    </nav>
+  </div>
+</header>

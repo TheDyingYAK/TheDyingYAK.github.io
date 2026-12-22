@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<article class="post note">
+  <header class="post-head">
+    <p class="meta">
+      <span>Note</span>
+      {% if page.date %}
+        <span aria-hidden="true">·</span>
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
+      {% endif %}
+    </p>
+    <h1>{{ page.title }}</h1>
+    {% if page.lede %}
+      <p class="lede">{{ page.lede }}</p>
+    {% endif %}
+  </header>
+
+  {{ content }}
+
+  <nav class="post-end" aria-label="Note">
+    <a href="{{ '/notes/' | relative_url }}">← Notes</a>
+  </nav>
+</article>
